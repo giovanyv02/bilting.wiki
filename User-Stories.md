@@ -8,7 +8,7 @@
   * When I'm on the `/signup` page:
     * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
-      * So that I can seamlessly access the site's functionality
+      
   * When I enter invalid data on the sign-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
     * So that I can try again without needing to refill forms I entered valid data into.
@@ -19,7 +19,7 @@
   * When I'm on the `/login` page:
     * I would like to be able to enter my email and password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the lob-up form.
-      * So that I can seamlessly access the site's functionality
+      
   * When I enter invalid data on the log-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
@@ -35,104 +35,59 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be still be on the same page that I was one
       * So that I can easily log out to keep my information secure.
 
-## Questions
+## Review
 
-### Create Questions
+### Create review
 
-* As a logged in user, I want to be able to post new questions.
-  * When I'm on the `/new-question` page:
-    * I can write and submit a new Question.
-      * So that I can ask a question to the whole world.
+* As a logged in user, I want to be able to post new review.
+  * When I'm on the `/new-review` page:
+    * I can write and submit a new Review if I have not review this product yet.
+      
 
-### Viewing Questions
+### Viewing Reviews
 
-* As a logged in user, I want to be able to view a selection of the most recent Questions.
-  * When I'm on the `/` page:
-    * I can view the ten most recently posted questions.
-      * So that I can read and answer questions already posted.
+*  I want to be able to view a selection of the most recent reviews.
+  * When I'm on the `/productId/review` page:
+      * So that I can read reviews already posted.
 
-* As a logged in user, I want to be able to view a specific question and its associated answers and follows.
-  * When I'm on the `/:id` page:
-    * I can view the content of the question, as well as the associated answers and follows.
-      * So that I can read and interact with the questions and answers already posted.
+### Updating reviews
 
-### Updating Questions
+* As a logged in user, I want to be able to edit my reviews by clicking an Edit button associated with the product .
+    * I can click "Edit" to make changes to reviews I have posted.
+      
 
-* As a logged in user, I want to be able to edit my question by clicking an Edit button associated with the question anywhere that question appears.
-  * When I'm on the `/`, `/:id`, or `/profile/:id` pages:
-    * I can click "Edit" to make permanent changes to questions I have posted.
-      * So that I can fix any errors I make in my question.
+### Deleting Reviews
 
-### Deleting Questions
+* As a logged in user, I want to be able to delete my reviews by clicking a Delete button associated with the product on the product detail page.
+    * I can click "Delete" to permanently remove a review I have posted.
 
-* As a logged in user, I want to be able to delete my question by clicking a Delete button associated with the question anywhere that question appears.
-  * When I'm on the `/`, `/:id`, or `/profile/:id` pages:
-    * I can click "Delete" to permanently delete a question I have posted.
-      * So that when I realize I don't want to ask that question anymore, I can remove it.
+## Carts
 
-## Answers
+### Create carts
 
-### Create Answers
+*  I want to be able to add items to a Cart.
+  * When I'm on any page that display the items
+    
 
-* As a logged in user, I want to be able to post an answer to a question.
-  * When I'm on the `/:id` page:
-    * I can write and submit a new answer.
-      * So that I can reply to a question with an answer or follow-up questions.
+### See Carts
 
-### Viewing Answers
+*  I want to be able to view a my carts with all the products that I added in it .
+  * When I'm on the `/cart` page:
+    * I can view the content in my carts.
+      * So that I can read and interact with the items in it.
 
-* As a logged in user, I want to be able to view a specific question and its associated answers and follows.
-  * When I'm on the `/:id` page:
-    * I can view the content of the question, as well as the associated answers and follows ordered by date, oldest being at the top.
-      * So that I can read and interact with the questions and answers already posted.
+### Updating carts
 
-### Updating Answers
+*  I want to be able to edit my carts an removing items or change the quantity of an item.
+  * When I'm on the "/cart" pages
 
-* As a logged in user, I want to be able to edit my answer by clicking an Edit button associated with the answer anywhere that answer appears.
-  * When I'm on the `/` or `/:id` pages:
-    * I can click "Edit" to make permanent changes to answers I have posted.
-      * So that I can fix any errors I make in my question.
+### Deleting Carts
 
-### Deleting Answers
+*  I want to be able to remove all items in my carts.
+  * When I'm on the `/carts:
+    * I can click checkout to permanently buy/remove all items that I put in my carts.
+     
 
-* As a logged in user, I want to be able to delete my answer by clicking a Delete button associated with the answer anywhere that answer appears.
-  * When I'm on the `/` or `/:id` pages:
-    * I can click "Delete" to permanently delete an answer I have posted.
-      * So that when I realize I don't want to answer that question anymore, I can remove what I wrote before.
-
-
-## Tags
-
-### Create Tags
-
-* As a logged in user, I want to be able to create or add a tag to my question.
-  * When I'm on the `/:id` page:
-    * I can create a new tag and add it to my question.
-      * So that the question can have relevant tags applied to it.
-
-### Viewing Tags
-
-* As a logged in user, I want to be able to view a specific tag and its associated questions.
-  * When I'm on the `/tags/:id` page:
-    * I can view the tag, as well as the associated questions, ordered by newest.
-      * So that I can read and interact with the questions related to that tag.
-
-
-## Follows
-
-### Create Follows
-
-* As a logged in user, I want to be able to create a follow on a question.
-  * When I'm on the `/:id` page:
-    * I can create a follow on a question.
-      * So that I can follow a specific question.
-
-### Delete Follows
-
-* As a logged in user, I want to be able to delete a follow off of a question that I had previously followed.
-  * When I'm on the `/:id` page:
-    * I can view the follow and remove it from the question.
-      * So that I can stop following that question.
