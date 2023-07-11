@@ -1,6 +1,7 @@
 ## sign up
 ![Screenshot (9)](https://github.com/giovanyv02/bilting/assets/120592184/76ed7359-ad37-499f-809f-45c02ff85152)
-![Screenshot (10)](https://github.com/giovanyv02/bilting/assets/120592184/c035110f-4eab-4a22-887d-8eead92852cc)
+![Screenshot (25)](https://github.com/giovanyv02/bilting/assets/120592184/807b631e-95c0-4a72-871e-349e5a933107)
+
 
 ## log in
 ![Screenshot (11)](https://github.com/giovanyv02/bilting/assets/120592184/d177a8d9-acb1-44e0-8f37-ef4695c5176d)
