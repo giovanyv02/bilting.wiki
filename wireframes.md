@@ -1,29 +1,35 @@
 ## sign up
-![Screenshot (9)](https://github.com/giovanyv02/bilting/assets/120592184/76ed7359-ad37-499f-809f-45c02ff85152)
-![Screenshot (25)](https://github.com/giovanyv02/bilting/assets/120592184/807b631e-95c0-4a72-871e-349e5a933107)
+![Screenshot (9)](https://github.com/giovanyv02/bilting/assets/120592184/6d51166f-62d8-4c0d-8d9a-4bfb24adee01)
+![Screenshot (25)](https://github.com/giovanyv02/bilting/assets/120592184/e47eaa80-bb2a-4045-b2a0-dd401004d47b)
+
 
 
 ## log in
-![Screenshot (11)](https://github.com/giovanyv02/bilting/assets/120592184/d177a8d9-acb1-44e0-8f37-ef4695c5176d)
-![Screenshot (12)](https://github.com/giovanyv02/bilting/assets/120592184/549d3b97-65d9-473a-a81b-d33f227b21de)
+![Screenshot (11)](https://github.com/giovanyv02/bilting/assets/120592184/53070eeb-59dd-4032-88ca-6f653ba07905)
+
 
 ## Home page
-![Screenshot (13)](https://github.com/giovanyv02/bilting/assets/120592184/17d4a84a-4db2-474d-a905-2ecc56099b46)
-![Screenshot (14)](https://github.com/giovanyv02/bilting/assets/120592184/6a605191-e00b-4830-9ae2-4eb66f55adb7)
-![Screenshot (15)](https://github.com/giovanyv02/bilting/assets/120592184/0ace7f71-3a80-44d5-ad2e-0a184f17ce53)
-![Screenshot (16)](https://github.com/giovanyv02/bilting/assets/120592184/2eb07403-7c2b-4c48-bb9f-be3e4fb8ec5e)
+![Screenshot (13)](https://github.com/giovanyv02/bilting/assets/120592184/9a79604a-21a1-42e1-8a36-0006ec5babcb)
+![Screenshot (14)](https://github.com/giovanyv02/bilting/assets/120592184/c7656dce-8f99-4b8d-88ab-9f4002afbe3b)
+![Screenshot (15)](https://github.com/giovanyv02/bilting/assets/120592184/802bc1f3-d6ca-4f02-82f5-8256ddfe4ccb)
+![Screenshot (16)](https://github.com/giovanyv02/bilting/assets/120592184/10bfdaaa-6fb8-4fd0-b066-e0676789971c)
+
 
 ## Item detail page
-![Screenshot (17)](https://github.com/giovanyv02/bilting/assets/120592184/cfc49a91-cc26-42a4-a98e-f0aacb9de8b7)
-![Screenshot (18)](https://github.com/giovanyv02/bilting/assets/120592184/bab7414d-2090-4fa6-afcf-6f8975bdee3b)
+![Screenshot (17)](https://github.com/giovanyv02/bilting/assets/120592184/70862ebc-e3a3-4849-bea6-f8242050c645)
+![Screenshot (18)](https://github.com/giovanyv02/bilting/assets/120592184/5e6f1df6-9192-47c8-82ea-9aa5bb3cf60c)
+
 
 ## Cart page
-![Screenshot (20)](https://github.com/giovanyv02/bilting/assets/120592184/6574d694-667e-4bbf-8078-b613b47b1cbb)
+![Screenshot (20)](https://github.com/giovanyv02/bilting/assets/120592184/7fbbf4ca-ec53-49c7-888c-b3a945a1fe5e)
+
 
 ## Create review
-![Screenshot (21)](https://github.com/giovanyv02/bilting/assets/120592184/527771df-71f1-46d2-9bd5-e0314d824220)
-![Screenshot (22)](https://github.com/giovanyv02/bilting/assets/120592184/db027b5f-c54e-4cc2-af67-4cdadd40cae9)
+![Screenshot (21)](https://github.com/giovanyv02/bilting/assets/120592184/a9e8fdd5-131d-4c79-8534-2f8087a58f98)
+![Screenshot (22)](https://github.com/giovanyv02/bilting/assets/120592184/b416e391-514b-417b-bbef-42678ce0bb01)
+
 
 ## All reviews
-![Screenshot (23)](https://github.com/giovanyv02/bilting/assets/120592184/dc109f54-c45c-4dce-b432-4481c4c7f798)
-![Screenshot (24)](https://github.com/giovanyv02/bilting/assets/120592184/525ff347-d97d-49dc-ba60-d946488cd5e7)
+![Screenshot (23)](https://github.com/giovanyv02/bilting/assets/120592184/48dbf1e2-14ec-441d-acdf-c36a7003cd87)
+
+![Screenshot (24)](https://github.com/giovanyv02/bilting/assets/120592184/66e2dcbf-1286-46b0-a043-f9d546419e63)
