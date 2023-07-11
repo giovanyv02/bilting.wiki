@@ -11,7 +11,7 @@ User can add their carts
 user can remove from carts
 log in user can checkout
 
-##3. Reviews
+## 3. Reviews
  all users can read users
 log in users can add reviews
 user that have review can update and delete reviews
