@@ -15,3 +15,11 @@ log in user can checkout
  all users can read users
 log in users can add reviews
 user that have review can update and delete reviews
+
+## 4. Favorites
+log in user can add and remove items in favorites
+
+## 5. Payments
+log in user can add their payment information
+log in user can edit their payment info
+log in user can remove their payment info
