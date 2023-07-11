@@ -1,1 +1,2 @@
-[Untitled.pdf](https://github.com/giovanyv02/bilting/files/12016628/Untitled.pdf)
+
+![bilting diagram](https://github.com/giovanyv02/bilting/assets/120592184/01e5d84f-931c-4554-acb5-577efc7ced00)
